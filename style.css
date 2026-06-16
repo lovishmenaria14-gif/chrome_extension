@@ -1,0 +1,66 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    width:400px;
+    padding:20px;
+    background:linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+    color:white;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.options{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+select{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+}
+
+button{
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+#summarize{
+    background:#00c853;
+    color:white;
+}
+
+#copy-btn{
+    background:#2196f3;
+    color:white;
+}
+
+#result{
+    background:rgba(255,255,255,0.15);
+    padding:15px;
+    border-radius:10px;
+    min-height:200px;
+    white-space:pre-wrap;
+    overflow-y:auto;
+}
